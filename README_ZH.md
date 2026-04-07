@@ -166,6 +166,15 @@ npx @anthropic/meegle-mcp mcp --config config.json
 
 ---
 
+## 作者
+
+**Nguyen Ngoc Tuan**
+Transform Group 创始人兼 CEO
+Lark 铂金合作伙伴
+邮箱：jimmy@transform.vn
+
+---
+
 ## 许可证
 
 MIT

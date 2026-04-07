@@ -166,6 +166,15 @@ Dòng lệnh > Biến môi trường > File cấu hình > Mặc định
 
 ---
 
+## Tác giả
+
+**Nguyen Ngoc Tuan**
+Founder & CEO, Transform Group
+Lark Platinum Partner
+Email: jimmy@transform.vn
+
+---
+
 ## Giấy phép
 
 MIT

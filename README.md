@@ -166,6 +166,15 @@ Command line > Environment variables > Config file > Defaults
 
 ---
 
+## Author
+
+**Nguyen Ngoc Tuan**
+Founder & CEO, Transform Group
+Lark Platinum Partner
+Email: jimmy@transform.vn
+
+---
+
 ## License
 
 MIT

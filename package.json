@@ -4,7 +4,7 @@
   "description": "Meegle (Feishu Project) OpenAPI MCP Server",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "author": "jimmy",
+  "author": "Nguyen Ngoc Tuan <jimmy@transform.vn>",
   "license": "MIT",
   "bin": {
     "meegle-mcp": "dist/cli.js"
